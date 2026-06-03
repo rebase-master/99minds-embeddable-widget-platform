@@ -13,7 +13,7 @@ gem "puma", ">= 5.0"
 gem "redis", ">= 5"
 
 # Background jobs.
-gem "sidekiq", "~> 7.3"
+gem "sidekiq", "~> 8.0"
 
 gem "connection_pool", "~> 2.4"
 
